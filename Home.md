@@ -1,1 +1,4 @@
-Welcome to the MeowCraft wiki!
+### 简介
+本插件是米服专用插件，是对现有插件的补充和扩展，实现了原先 ScriptCraft 的脚本的所有功能，并添加了许多新的功能。
+
+## 
