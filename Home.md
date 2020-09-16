@@ -17,7 +17,7 @@
 
 * [指令监视模块](https://github.com/MirandaMeow/MeowCraft/wiki/%E6%8C%87%E4%BB%A4%E7%9B%91%E8%A7%86%E6%A8%A1%E5%9D%97)
 
-* [经验值与金钱互转模块](https://github.com/MirandaMeow/MeowCraft/wiki/%E6%8C%87%E4%BB%A4%E7%9B%91%E8%A7%86%E6%A8%A1%E5%9D%97)
+* [经验值与金钱互转模块](https://github.com/MirandaMeow/MeowCraft/wiki/%E7%BB%8F%E9%AA%8C%E5%80%BC%E4%B8%8E%E9%87%91%E9%92%B1%E4%BA%92%E8%BD%AC%E6%A8%A1%E5%9D%97)
 
 * 死亡不掉落模块
 
