@@ -5,7 +5,7 @@
 直接把 jar 文件放入 plugins 里，如果有旧配置文件，需要删除，最后重启服务器。
 
 # 功能
-* 指令监视模块
+* [指令监视模块](https://github.com/MirandaMeow/MeowCraft/wiki/%E6%8C%87%E4%BB%A4%E7%9B%91%E8%A7%86%E6%A8%A1%E5%9D%97)
 
 * 经验值与金钱互转模块
 
