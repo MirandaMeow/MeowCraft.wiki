@@ -21,7 +21,7 @@
 
 * [死亡不掉落模块](https://github.com/MirandaMeow/MeowCraft/wiki/%E6%AD%BB%E4%BA%A1%E4%B8%8D%E6%8E%89%E8%90%BD%E6%A8%A1%E5%9D%97)
 
-* 限时飞行模块
+* [限时飞行模块](https://github.com/MirandaMeow/MeowCraft/wiki/%E9%99%90%E6%97%B6%E9%A3%9E%E8%A1%8C%E6%A8%A1%E5%9D%97)
 
 * 血量最大值设置模块
 
