@@ -27,6 +27,6 @@
 
 * [血量最大值设置模块](https://github.com/MirandaMeow/MeowCraft/wiki/%E8%A1%80%E9%87%8F%E6%9C%80%E5%A4%A7%E5%80%BC%E8%AE%BE%E7%BD%AE%E6%A8%A1%E5%9D%97)
 
-* 一键清包模块
+* [一键清包模块](https://github.com/MirandaMeow/MeowCraft/wiki/%E4%B8%80%E9%94%AE%E6%B8%85%E5%8C%85%E6%A8%A1%E5%9D%97)
 
 * 显示延迟模块
