@@ -5,7 +5,7 @@
 直接把 jar 文件放入 plugins 里，如果有旧配置文件，需要删除，最后重启服务器。
 
 # 功能
-* **职业模块**
+* [**职业模块**](https://github.com/MirandaMeow/MeowCraft/wiki/%E8%81%8C%E4%B8%9A%E6%A8%A1%E5%9D%97)
 
 * **小镇模块**
 
