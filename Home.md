@@ -15,6 +15,8 @@
 
 * **剑冢模块**
 
+* **烙印卷轴模块**
+
 * [指令监视模块](https://github.com/MirandaMeow/MeowCraft/wiki/%E6%8C%87%E4%BB%A4%E7%9B%91%E8%A7%86%E6%A8%A1%E5%9D%97)
 
 * [经验值与金钱互转模块](https://github.com/MirandaMeow/MeowCraft/wiki/%E7%BB%8F%E9%AA%8C%E5%80%BC%E4%B8%8E%E9%87%91%E9%92%B1%E4%BA%92%E8%BD%AC%E6%A8%A1%E5%9D%97)
@@ -24,8 +26,6 @@
 * [限时飞行模块](https://github.com/MirandaMeow/MeowCraft/wiki/%E9%99%90%E6%97%B6%E9%A3%9E%E8%A1%8C%E6%A8%A1%E5%9D%97)
 
 * 血量最大值设置模块
-
-* 烙印卷轴模块
 
 * 一键清包模块
 
