@@ -25,7 +25,7 @@
 
 * [限时飞行模块](https://github.com/MirandaMeow/MeowCraft/wiki/%E9%99%90%E6%97%B6%E9%A3%9E%E8%A1%8C%E6%A8%A1%E5%9D%97)
 
-* 血量最大值设置模块
+* [血量最大值设置模块](https://github.com/MirandaMeow/MeowCraft/wiki/%E8%A1%80%E9%87%8F%E6%9C%80%E5%A4%A7%E5%80%BC%E8%AE%BE%E7%BD%AE%E6%A8%A1%E5%9D%97)
 
 * 一键清包模块
 
