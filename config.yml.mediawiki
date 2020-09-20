@@ -1,0 +1,68 @@
+```
+Settings:
+  # 设置是否在聊天窗口显示插件前缀
+  prefix: true
+
+DeadCost:
+  # 设置死亡不掉落费率
+  ratio: 10
+
+EggCatcher:
+  # 设置捕捉蛋费用
+  cost: 100
+  # 设置捕捉蛋成功几率
+  chance: 30
+  # 设置各个生物是否能被捕捉
+  mobs:
+    BAT: true
+    BEE: true
+    BLAZE: true
+    CAT: true
+    CHICKEN: true
+    COD: true
+    COW: true
+    CREEPER: true
+    DOLPHIN: true
+    DONKEY: true
+    DROWNED: true
+    ENDERMAN: true
+    ENDERMITE: true
+    EVOKER: true
+    FOX: true
+    GHAST: true
+    GIANT: true
+    GUARDIAN: true
+    HORSE: true
+    HUSK: true
+    ILLUSIONER: true
+    LLAMA: true
+    MULE: true
+    OCELOT: true
+    PANDA: true
+    PARROT: true
+    PHANTOM: true
+    PIG: true
+    PILLAGER: true
+    PLAYER: true
+    PUFFERFISH: true
+    RABBIT: true
+    RAVAGER: true
+    SALMON: true
+    SHEEP: true
+    SHULKER: true
+    SILVERFISH: true
+    SKELETON: true
+    SLIME: true
+    SNOWMAN: true
+    SPIDER: true
+    SQUID: true
+    STRAY: true
+    TURTLE: true
+    VEX: true
+    VILLAGER: true
+    VINDICATOR: true
+    WITCH: true
+    WITHER: true
+    WOLF: true
+    ZOMBIE: true
+```
