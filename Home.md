@@ -15,7 +15,7 @@
 
 * [**剑冢模块**](https://github.com/MirandaMeow/MeowCraft/wiki/%E5%89%91%E5%86%A2%E6%A8%A1%E5%9D%97)
 
-* **烙印卷轴模块**
+*[ **烙印卷轴模块**](https://github.com/MirandaMeow/MeowCraft/wiki/%E7%83%99%E5%8D%B0%E5%8D%B7%E8%BD%B4%E6%A8%A1%E5%9D%97)
 
 * [指令监视模块](https://github.com/MirandaMeow/MeowCraft/wiki/%E6%8C%87%E4%BB%A4%E7%9B%91%E8%A7%86%E6%A8%A1%E5%9D%97)
 
