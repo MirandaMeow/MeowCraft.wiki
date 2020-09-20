@@ -7,7 +7,7 @@
 # 功能
 * [**职业模块**](https://github.com/MirandaMeow/MeowCraft/wiki/%E8%81%8C%E4%B8%9A%E6%A8%A1%E5%9D%97)
 
-* **小镇模块**
+* [**小镇模块**](https://github.com/MirandaMeow/MeowCraft/wiki/%E5%B0%8F%E9%95%87%E6%A8%A1%E5%9D%97)
 
 * **捕捉蛋模块**
 
