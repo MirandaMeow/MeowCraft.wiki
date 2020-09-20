@@ -13,7 +13,7 @@
 
 * [**骰娘模块**](https://github.com/MirandaMeow/MeowCraft/wiki/%E9%AA%B0%E5%A8%98%E6%A8%A1%E5%9D%97)
 
-* **剑冢模块**
+* [**剑冢模块**](https://github.com/MirandaMeow/MeowCraft/wiki/%E5%89%91%E5%86%A2%E6%A8%A1%E5%9D%97)
 
 * **烙印卷轴模块**
 
