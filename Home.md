@@ -32,7 +32,7 @@
 * [显示延迟模块](https://github.com/MirandaMeow/MeowCraft/wiki/%E6%98%BE%E7%A4%BA%E5%BB%B6%E8%BF%9F%E6%A8%A1%E5%9D%97)
 
 # 配置文件
-config.yml
+[config.yml](https://github.com/MirandaMeow/MeowCraft/wiki/config.yml)
 
 playerData.yml
 
