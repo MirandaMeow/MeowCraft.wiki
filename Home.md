@@ -32,11 +32,11 @@
 * [显示延迟模块](https://github.com/MirandaMeow/MeowCraft/wiki/%E6%98%BE%E7%A4%BA%E5%BB%B6%E8%BF%9F%E6%A8%A1%E5%9D%97)
 
 # 配置文件
-[config.yml](https://github.com/MirandaMeow/MeowCraft/wiki/config.yml)
+[一般配置](https://github.com/MirandaMeow/MeowCraft/wiki/config.yml)
 
 playerData.yml
 
-skills.yml
+[技能配置](https://github.com/MirandaMeow/MeowCraft/wiki/skills.yml)
 
 temp.yml
 
