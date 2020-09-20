@@ -11,7 +11,7 @@
 
 * [**捕捉蛋模块**](https://github.com/MirandaMeow/MeowCraft/wiki/%E6%8D%95%E6%8D%89%E8%9B%8B%E6%A8%A1%E5%9D%97)
 
-* **骰娘模块**
+* [**骰娘模块**](https://github.com/MirandaMeow/MeowCraft/wiki/%E9%AA%B0%E5%A8%98%E6%A8%A1%E5%9D%97)
 
 * **剑冢模块**
 
