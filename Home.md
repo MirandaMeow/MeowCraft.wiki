@@ -34,12 +34,8 @@
 # 配置文件
 [一般配置](https://github.com/MirandaMeow/MeowCraft/wiki/config.yml)
 
-playerData.yml
-
 [技能配置](https://github.com/MirandaMeow/MeowCraft/wiki/skills.yml)
-
-temp.yml
 
 [剑冢配置](https://github.com/MirandaMeow/MeowCraft/wiki/temples.yml)
 
-towns.yml
+[小镇配置](https://github.com/MirandaMeow/MeowCraft/wiki/towns.yml)
