@@ -40,6 +40,6 @@ playerData.yml
 
 temp.yml
 
-temples.yml
+[剑冢配置](https://github.com/MirandaMeow/MeowCraft/wiki/temples.yml)
 
 towns.yml
