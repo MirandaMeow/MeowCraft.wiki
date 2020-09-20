@@ -9,7 +9,7 @@
 
 * [**小镇模块**](https://github.com/MirandaMeow/MeowCraft/wiki/%E5%B0%8F%E9%95%87%E6%A8%A1%E5%9D%97)
 
-* **捕捉蛋模块**
+* [**捕捉蛋模块**](https://github.com/MirandaMeow/MeowCraft/wiki/%E6%8D%95%E6%8D%89%E8%9B%8B%E6%A8%A1%E5%9D%97)
 
 * **骰娘模块**
 
