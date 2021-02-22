@@ -30,6 +30,7 @@
 * [一键清包模块](https://github.com/MirandaMeow/MeowCraft/wiki/%E4%B8%80%E9%94%AE%E6%B8%85%E5%8C%85%E6%A8%A1%E5%9D%97)
 
 * [显示延迟模块](https://github.com/MirandaMeow/MeowCraft/wiki/%E6%98%BE%E7%A4%BA%E5%BB%B6%E8%BF%9F%E6%A8%A1%E5%9D%97)
+* [NPC 交易面板](https://github.com/MirandaMeow/MeowCraft/wiki/NPC-%E4%BA%A4%E6%98%93%E6%A8%A1%E5%9D%97)
 
 # 配置文件
 * [一般配置](https://github.com/MirandaMeow/MeowCraft/wiki/config.yml)
