@@ -35,6 +35,8 @@
 
 * [怪物卡片模块](https://github.com/MirandaMeow/MeowCraft/wiki/%E6%80%AA%E7%89%A9%E5%8D%A1%E7%89%87%E6%A8%A1%E5%9D%97)
 
+* [怪物掉落模块](https://github.com/MirandaMeow/MeowCraft/wiki/%E6%80%AA%E7%89%A9%E6%8E%89%E8%90%BD%E6%A8%A1%E5%9D%97)
+
 # 配置文件
 * [一般配置](https://github.com/MirandaMeow/MeowCraft/wiki/config.yml)
 
