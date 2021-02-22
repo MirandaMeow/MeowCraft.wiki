@@ -33,6 +33,8 @@
 
 * [NPC 交易模块](https://github.com/MirandaMeow/MeowCraft/wiki/NPC-%E4%BA%A4%E6%98%93%E6%A8%A1%E5%9D%97)
 
+* [怪物卡片模块](https://github.com/MirandaMeow/MeowCraft/wiki/%E6%80%AA%E7%89%A9%E5%8D%A1%E7%89%87%E6%A8%A1%E5%9D%97)
+
 # 配置文件
 * [一般配置](https://github.com/MirandaMeow/MeowCraft/wiki/config.yml)
 
