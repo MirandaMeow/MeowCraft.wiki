@@ -37,6 +37,8 @@
 
 * [怪物掉落模块](https://github.com/MirandaMeow/MeowCraft/wiki/%E6%80%AA%E7%89%A9%E6%8E%89%E8%90%BD%E6%A8%A1%E5%9D%97)
 
+* [奖励箱模块](https://github.com/MirandaMeow/MeowCraft/wiki/%E5%A5%96%E5%8A%B1%E7%AE%B1%E6%A8%A1%E5%9D%97)
+
 # 配置文件
 * [一般配置](https://github.com/MirandaMeow/MeowCraft/wiki/config.yml)
 
